@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BigMarkIMS</title>
+  <link rel="stylesheet" href = "style.css">
+</head>
+<body>
+  <h1>BigMark <em>I.M.S</em></h1>
+
+  <div class="form-section">
+    <h3>Add / Update Item</h3>
+    <form id="itemForm">
+      <input type="hidden" id="itemId">
+      <input type="text" id="itemName" placeholder="Item Name" required>
+      <input type="number" id="buyingPrice" placeholder="Buying Price" required>
+      <input type="number" id="sellingPrice" placeholder="Selling Price" required>
+      <input type="number" id="stock" placeholder="Stock" required>
+      <input type="url" id="image" placeholder="Image URL" required>
+      <button type="submit">Save Item</button>
+    </form>
+  </div>
+
+  <div class="checkout-section">
+    <h3>Checkout</h3>
+    <form id="checkoutForm">
+      <select id="checkoutItem" required></select>
+      <input type="number" id="checkoutQuantity" placeholder="Quantity" required>
+      <button type="submit">Checkout</button>
+    </form>
+  </div>
+
+  <div class="card-container" id="itemsContainer"></div>
+
+  <script src="src/script.js"></script>
+</body>
+</html>
